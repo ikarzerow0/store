@@ -1,0 +1,506 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+
+.container{
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+body{
+    background: #c3bdb0;
+}
+
+
+
+.header__nav{
+    background: #212121;
+    padding: 20px 0;
+}
+
+.header__container{
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+
+
+.header__nav-list{
+    display: flex;
+    gap: 120px;
+}
+
+.header__nav-link:hover{
+    opacity: 0.5;
+    transition: 500ms;
+}
+
+.header__nav-link{
+    font-family: Oxygen-Bold;
+    font-weight: 400;
+    font-size: 20px;
+    color: #f0f0f0;
+}
+
+
+.header__nav-icons{
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+
+.header__nav-count{
+    border-radius: 100%;
+    background: #a22b4d;
+    height: 17px;
+    width: 17px;
+    font-family: Oxygen-Bold;
+    font-weight: 400;
+    font-size: 14px;
+    color: #c3bdb0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+
+.header__nav-icons{
+    position: relative;
+}
+
+.intro__link{
+    font-family: Oxygen-Bold;
+    font-weight: 700;
+    font-size: 20px;
+    color: #f0f0f0;
+}
+
+
+.intro__title{
+    font-family: Montserrat-Semibold;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 120%;
+    text-transform: uppercase;
+    color: #f0f0f0;
+    max-width: 920px;
+    width: 100%;
+    margin-bottom: 80px;
+}
+
+
+.intro{
+   background: url(../images/garderob.jpg) no-repeat center /cover ;
+   height: 900px;
+   display: flex;
+   align-items: center;
+   
+}
+
+
+.intro__links{
+   display: flex;
+   gap: 30px;
+   
+}
+
+.intro__link{
+    border: 2px solid #c3bdb0;
+    max-width: 255px;
+    width: 100%;
+    height: 86px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro__link:hover{
+    background-color: #212121;
+    transition: 500ms;
+}
+
+
+.product__list{
+    height: 120px;
+    box-shadow: 0 2px 13px 2px rgba(0, 0, 0, 0.25);
+    background: #dedad1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    transform: translateY(-60px);
+}
+
+
+.products__list-link{
+    font-family: Montserrat-Bold;
+    font-weight: 700;
+    font-size: 16px;
+    color: #7c7c7c;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    transition: 500ms;
+}
+
+
+
+.products__list-link:hover{
+    color: #212121;
+    
+}
+
+
+.products__list-link::after{
+    content: '';
+    display: block;
+    width: 2px;
+    height: 37px;
+    background: #212121;
+}
+
+.products__list-link.last::after{
+    display: none;
+}
+
+.product__box{
+    margin-top: 20px;
+}
+
+.products__card{
+    background: url(../images/bejeviy.png);
+}
+
+
+.products__card{
+    position: relative;
+    border: 1px solid #212121;
+    max-width: 350px;
+    width: 100%;
+    background: #dedad1;
+    padding: 100px 20px 20px 20px;
+}
+
+
+.products__card-heart{
+    position: absolute;
+    left: 25px;
+    top: 25px;
+}
+
+
+.products__card-picture{
+    display: flex;
+    justify-content: center;
+}
+
+.products__card-name{
+    font-family: Montsserat-Bold;
+    font-weight: 700;
+    font-size: 20px;
+    color: #313131;
+    margin-top: 28px;
+    margin-bottom: 9px;
+}
+
+.products__card-model{
+    font-family: Oxygen-Regular ;
+    font-weight: 400;
+    font-size: 16px;
+    color: #939393;
+    margin-bottom: 18px;
+}
+
+.products__card-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+
+.products__card-link{
+    border: 2px solid #212121;
+    width: 157px;
+    height: 52px;
+    font-family: Oxygen-Bold;
+    font-weight: 700;
+    font-size: 16px;
+    color: #212121;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.producta__card-price{
+    font-family: Oxygen-Bold;
+    font-weight: 700;
+    font-size: 24px;
+    color: #212121;
+}
+
+.products__box{
+    display: flex;
+    flex-wrap: wrap;
+    gap : 30px;
+}
+
+
+.products__card.discount::before{
+    content: url(../images/line.svg);
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.products__card.discount::after{
+    content: '40%';
+    font-family: Oxtgen-Bold;
+    font-weight: 700;
+    font-size: 20px;
+    color: #f0f0f0;
+    position: absolute;
+    top: 40px;
+    right: 20px;
+}
+
+
+.info{
+    margin: 180px 0;
+}
+
+
+.info__title{
+    font-family: Montserrat-Semibold;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 120%;
+    text-transform: uppercase;
+    color: #212121;
+}
+
+
+.info__text{
+    font-family: Oxygen-Regular;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 120%;
+    color: #212121;
+    margin-top: 44px;
+    margin-bottom: 95px;
+}
+
+.info__box-left{
+   max-width:  540px;
+   width: 100%;
+}
+
+.info__box-right{
+    max-width: 540px;
+    width: 100%;
+}
+
+.img__box-img{
+    width: 100%;
+    height: 100%;
+}
+
+.info__box{
+   display: flex;
+   gap: 30px;
+}
+
+.info__box-right{
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    max-width: 540px;
+    width: 100%;
+
+}
+.info__box-img {
+    width: 100%;
+}
+
+
+.footer{
+    background: #141510;
+    padding-top: 80px;
+    padding-bottom: 166px;
+}
+
+.footer__top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.footer__top-link{
+    font-family: Oxygen-Bold;
+    font-weight: 700;
+    font-size: 20px;
+    color: #f0f0f0;
+}
+
+.footer__top-field-input{
+    border: 1px solid #dedad1;
+    height: 76px;
+    background: #20211b;
+    width: 100%;
+    outline: none;
+    padding: 0 20px;
+    font-family: Oxygen-Bold;
+    font-weight: 700;
+    font-size: 20px;
+    color: #dedad1;
+}
+
+.footer__top-field{
+    max-width: 545px;
+    width: 100%;
+    position: relative;
+}
+
+.footer__top-field-icon{
+    position: absolute;
+    top: 17px;
+    right: 23px;
+}
+
+
+.footer__bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 140px;
+    
+}
+
+.footer__bottom-list{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 20px;
+
+}
+
+
+.footer__bottom-title{
+    font-family: Oxygen-Bold;
+font-weight: 700;
+font-size: 20px;
+color: #dedad1;
+}
+
+
+.footer__bottom-link{
+    font-family: Oxygen-bold;
+font-weight: 700;
+font-size: 16px;
+color: #dedad1;
+opacity: 0.5;
+}
+
+.footer__bottom-link:hover{
+    opacity: 1;
+    transition: 500ms;
+}
+
+
+@media (max-width:1140px){
+    .products__box{
+        justify-content: center;
+    }
+    .products__list-link::after{
+        display: none;
+    }
+
+    .products__list{
+        flex-wrap: wrap;
+        gap: 30px;
+        
+    }
+
+}
+
+
+@media (max-width:880px){
+    .header__container{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .intro{
+        height: 500px;
+    }
+
+    .intro__title{
+      font-size: 24px;
+
+    }
+
+    
+    .intro__link {
+        font-size: 16px;
+        max-width: 150px;
+        height: 50px;
+    }
+
+    .footer__top{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .products__list{
+        gap: 30px;
+    }
+}
+
+@media (max-width:600px){
+    .footer__bottom{
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .products__list-link{
+        flex-wrap: wrap;
+        font-size: 10px;
+    }
+
+    .header__nav-list{
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .info__title{
+        font-size: 15px;
+    }
+
+    .info__box,.info__box-right{
+      gap: 10px;
+    }
+
+    .products__list{
+        gap: 15px;
+    }
+}
